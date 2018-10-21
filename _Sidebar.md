@@ -1,4 +1,4 @@
-* [Home](https://github.com/DavidDr90/KeepersMaps/wiki)
+* [Home](https://github.com/DavidDr90/KeepersMaps---Public/wiki)
 <!--
 * [Team](https://github.com/DavidDr90/Lets-Talk/wiki/Team)
 
