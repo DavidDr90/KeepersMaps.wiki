@@ -1,11 +1,9 @@
 * [Home](https://github.com/DavidDr90/KeepersMaps/wiki)
-<!--
-* [Team](https://github.com/DavidDr90/Lets-Talk/wiki/Team)
 
-* Planning
-  * [Planing Inception](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
-  * [Specification Software Requirements](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
-  * [Software Design Specification](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
+* Meetings
+  * [Kick-Off Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
+  * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
+<!--  * [Software Design Specification](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
 
 * [User Manuals](https://github.com/DavidDr90/Lets-Talk/wiki/User-Manual)
 
