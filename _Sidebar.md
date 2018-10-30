@@ -4,9 +4,9 @@
   * [Kick-Off Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
   * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
 <!--  * [Software Design Specification](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
-
-* [User Manuals](https://github.com/DavidDr90/Lets-Talk/wiki/User-Manual)
-
+-->
+* [Project Documents](https://github.com/DavidDr90/Lets-Talk/wiki/User-Manual)
+<!--
 * Iterations
   * [Iteration 0 - ZFR - ProtoType](https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR)
   * [Iteration 1 - MVP - Server Side](https://github.com/DavidDr90/Lets-Talk/wiki/Iter1-MVP-Serve-Side)
