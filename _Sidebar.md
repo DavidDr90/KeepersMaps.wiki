@@ -4,7 +4,7 @@
   * Keepers Team:
     * [Kick-Off Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
     * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
-    * [DB Design, Locations and API](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
+    * [DB Design, Locations and API](https://github.com/DavidDr90/KeepersMaps/wiki/Third-Meeting)
   * Academic Advisor:
     * [First Meeting]()
 
