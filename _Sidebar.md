@@ -1,11 +1,14 @@
 * [Home](https://github.com/DavidDr90/KeepersMaps/wiki)
 
-* Meetings
-  * [Kick-Off Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
-  * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
-<!--  * [Software Design Specification](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
--->
-* [Project Documents](https://github.com/DavidDr90/Lets-Talk/wiki/User-Manual)
+* Meetings:
+  * Keepers Team:
+    * [Kick-Off Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/Inception)
+    * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
+    * [DB Design, Locations and API](https://github.com/DavidDr90/Lets-Talk/wiki/Software-Design-Specification)
+  * Academic Advisor:
+    * [First Meeting]()
+
+* Project Documents
 <!--
 * Iterations
   * [Iteration 0 - ZFR - ProtoType](https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR)
