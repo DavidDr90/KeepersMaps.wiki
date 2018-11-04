@@ -1,4 +1,4 @@
-# welcome Meeting
+# Welcome Meeting
 #### Date: 4.11.2018, Location: JCE, Advisor's Office
 ## Present
 * David Recanati
