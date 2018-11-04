@@ -6,7 +6,7 @@
     * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
     * [DB Design, Locations and API](https://github.com/DavidDr90/KeepersMaps/wiki/Third-Meeting)
   * Academic Advisor:
-    * [First Meeting]()
+    * [First Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-First-Meeting)
 
 * Project Documents
 <!--
