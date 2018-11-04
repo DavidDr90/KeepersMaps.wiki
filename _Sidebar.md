@@ -3,7 +3,7 @@
 * Meetings:
   * Keepers Team:
     * [Kick-Off Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Keepers-first-meeting)
-    * [Technical Meeting](https://github.com/DavidDr90/Lets-Talk/wiki/SRS)
+    * [Technical Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Technical-Meeting---Second-Meeting)
     * [DB Design, Locations and API](https://github.com/DavidDr90/KeepersMaps/wiki/Third-Meeting)
   * Academic Advisor:
     * [First Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-First-Meeting)
