@@ -7,6 +7,7 @@
     * [DB Design, Locations and API](https://github.com/DavidDr90/KeepersMaps/wiki/Third-Meeting)
   * Academic Advisor:
     * [First Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-First-Meeting)
+    * [Second Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-Second-Meeting)
 
 * Project Documents
 <!--
