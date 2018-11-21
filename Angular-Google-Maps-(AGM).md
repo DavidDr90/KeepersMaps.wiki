@@ -1,4 +1,5 @@
 # Angular Google Maps (AGM)
+<img align="right" src="https://github.com/DavidDr90/KeepersMaps/blob/master/images/angular-google-maps-logo.png">
 
 ## Introduction:
 The Angular Google Maps (AGM) is an open source library available under the MIT License. This library provider the user an easy way to implement and work with the Google Maps in any angular2 project. The AGM provide a basic functionality via @agm/core main library and more advanced use via the @agm/snazzy-info-window sub-library and @agm/js-marker-clusterer.
