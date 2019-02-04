@@ -11,11 +11,11 @@
     * [First Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-First-Meeting)
     * [Second Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-Second-Meeting)
     * [First Project Report](https://github.com/DavidDr90/KeepersMaps/wiki/First-Report-Meeting)
-    * [Prototype Report] (https://github.com/DavidDr90/KeepersMaps/wiki/Prototype-Report)
-
+    * [Prototype Report](https://github.com/DavidDr90/KeepersMaps/wiki/Prototype-Report)
+<!--
 * Project Documents
   * [Angular google Maps (AGM)](https://github.com/DavidDr90/KeepersMaps/wiki/Angular-Google-Maps-(AGM))
-<!--
+
 * Iterations
   * [Iteration 0 - ZFR - ProtoType](https://github.com/DavidDr90/Lets-Talk/wiki/Iter-0---ZFR)
   * [Iteration 1 - MVP - Server Side](https://github.com/DavidDr90/Lets-Talk/wiki/Iter1-MVP-Serve-Side)
