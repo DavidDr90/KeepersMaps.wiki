@@ -16,7 +16,7 @@
     * [Alpha Report](https://github.com/DavidDr90/KeepersMaps/wiki/Alpha-Report)
     * [Alpha Report II](https://github.com/DavidDr90/KeepersMaps/wiki/Alpha-Report-II)
     * [Alpha Report Feedback](https://github.com/DavidDr90/KeepersMaps/wiki/Alpha-Report-Feedback)
-
+    * [Beta Report](https://github.com/DavidDr90/KeepersMaps/wiki/Beta-Report)
 
 <!--
 * Project Documents
