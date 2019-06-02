@@ -8,6 +8,7 @@
     * [API Welcome Party!](https://github.com/DavidDr90/KeepersMaps/wiki/Fourth-Meeting)
     * [API Follow Up](https://github.com/DavidDr90/KeepersMaps/wiki/API-Follow-Up)
     * [Sync Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Sync-Meeting)
+    * [Sync Meeting II](https://github.com/DavidDr90/KeepersMaps/wiki/Sync-Meeting-II)
 
   * Academic Advisor:
     * [First Meeting](https://github.com/DavidDr90/KeepersMaps/wiki/Advisor-First-Meeting)
